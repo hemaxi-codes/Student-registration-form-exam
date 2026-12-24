@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("https://media.istockphoto.com/id/2167526670/photo/stack-of-books-next-to-an-open-laptop-on-a-wooden-desk-in-a-library-3d-rendering.jpg?s=612x612&w=0&k=20&c=V2eZwljTaeGcUonNp05TfMv628qWdepRfX2Dl0Yavbo=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container{
+    width: 55%;
+    margin: auto;
+    background-color: white;
+    border-radius: 35px 35px 35px 35px;
+    
+
+}
+
+.header{
+    background: linear-gradient(to right,#491A8C,#825DBD);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+.header i{
+    font-size: 55px;
+    margin-right: 15px;
+}
+.header h1{
+    display: inline-block;
+    font-size: 35px;
+    margin: 10px;
+}
+form{
+    padding: 35px 55px;
+}
+.input-group{
+    margin-bottom: 25px;
+}
+.input-group label{
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 11px;
+}
+.input-group label i{
+    font-size: 30px;
+    margin-right: 14px;
+    color: #5D3D94;
+}
+
+.gender{
+    display:flex;
+    margin: 10px;
+    
+}
+.gender label{
+    font-size: 22px;
+    font-weight: normal;
+}
+ .input{
+    padding: 10px;
+    width: 100%;
+}
+
+.radio {
+    margin-left: 10px;
+}
+
+button{
+    width: 100%;
+    height: 75px;
+    background-color: #4A1B8D;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+button i{
+    font-size: 28px;
+    margin-right: 10px;
+}
